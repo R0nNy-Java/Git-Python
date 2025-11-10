@@ -1,3 +1,4 @@
 #Hola
 #Gente
-print ("Hola Pepe");
+print ("Este universo es de los vaqueros")
+print ("Hola aña");
